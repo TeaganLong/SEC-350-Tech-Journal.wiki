@@ -28,3 +28,7 @@
 * commit 
 * save
 * exit
+
+### **Shortcuts**
+* clear console (clears the console window)
+* ctrl + c (stops a ping)
