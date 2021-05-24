@@ -1,4 +1,4 @@
 List of Linux Commands
 
-# **Logging in as Root**
+### **Logging in as Root**
 * sudo -i
