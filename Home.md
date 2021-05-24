@@ -1,1 +1,1 @@
-## Welcome to the SEC-350-Tech-Journal wiki!
+## Welcome to the SEC-350 Tech Journal!
