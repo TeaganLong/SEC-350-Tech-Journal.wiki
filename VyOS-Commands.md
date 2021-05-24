@@ -20,3 +20,11 @@
 * commit
 * save
 * exit
+
+### **Setting DNS and Default Gateway**
+* set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+* set system name
+* set system name-server 10.0.17.2
+* commit 
+* save
+* exit
