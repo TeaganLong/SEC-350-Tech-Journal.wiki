@@ -17,3 +17,9 @@ List of CentOS Commands
 ### **Viewing Network Settings**
 * ifconfig or ifconfig/all
 
+### **Checking status of services**
+* systemctl status "service"
+* Example: systemctl status httpd
+
+
+
