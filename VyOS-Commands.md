@@ -53,6 +53,9 @@
 * commit
 * save
 
+### **Checking DNS Configuration**
+* show service dns
+
 ### **Create the Zones**
 * set zone-policy zone WAN interface eth0
 
@@ -74,6 +77,11 @@
 
 ### **Authpriv Configuration**
 * set system syslog host 172.16.50.5 facility authpriv level info
+* commit
+* save
+
+### **Adding kern Facility**
+* set system syslog host 172.16.50.5 facility kern level debug
 * commit
 * save
 
