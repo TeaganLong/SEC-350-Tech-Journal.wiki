@@ -81,6 +81,14 @@
 * commit
 * save
 
+### **Checking the date/setting timezone**
+* date (Shows current date/timezone)
+* sudo timedatectl set-timezone UTC
+
+### **Log Entry with Date Command**
+* logger -t testUTC "time is now $(date)"
+* tail /var/log/messages | grep testUTC
+
 ### **Shortcuts**
 * clear console (clears the console window)
 * ctrl + c (stops a ping)
