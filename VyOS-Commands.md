@@ -70,6 +70,7 @@
 * set firewall name DMZ-to-WAN rule 10 destination address 172.16.200.10
 * set firewall name DMZ-to-WAN rule 10 destination port 514
 * set firewall name DMZ-to-WAN rule 10 protocol udp
+* set firewall name DMZ-to-WAN rule 10 description "description"
 
 ### **Authpriv Configuration**
 * set system syslog host 172.16.50.5 facility authpriv level info
