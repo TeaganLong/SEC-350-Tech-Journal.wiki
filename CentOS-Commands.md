@@ -64,3 +64,18 @@ ruleset(name="RemoteDevice"){
 * ls -l /var/log/remote-syslog/"hostname"/
 * cat /var/log/remote-syslog/"hostname"/*sshd*.log
 
+### **Install/Update tree package**
+* yum update
+* yum install tree
+
+### **Tree structure of remote-syslog directory**
+* tree /var/log/remote-syslog/
+
+### **Copying over/Installing Splunk to log01**
+* wget -c http://10.0.17.3/sec350/splunk-8.0.5.rpm
+* rpm -ivh splunk-8.0.5.rpm
+
+### **Starting Splunk**
+* cd /opt/splunk/bin
+* ./splunk start --accept-license
+* ./splunk enable boot-start
