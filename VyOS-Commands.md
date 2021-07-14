@@ -42,6 +42,11 @@
 * commit 
 * save
 
+### **Show NAT Source/Destination Rules**
+* show nat (All Source/Destination Rules)
+* show nat source rule "RuleNumber" (Source Rule)
+* show nat destination rule "RuleNumber" (Destination Rule)
+
 ### **Configuring for DNS Forwarding**
 * set service dns forwarding listen-address 172.16.50.2
 * set service dns forwarding allow-from 172.16.50.0/29
