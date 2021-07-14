@@ -21,5 +21,12 @@ List of CentOS Commands
 * systemctl status "service"
 * Example: systemctl status httpd
 
+### **Checking Firewall Settings**
+* sudo firewall-cmd --list-all
+* **Adding services:**
+* sudo firewall-cmd --zone=public --permanent --add-service="service"
+* sudo firewall-cmd --zone=public --permanent --list-services
+* same commands for adding ports, just switch --add-service for --add-port
 
-
+### **Restart Network**
+* systemctl restart network
