@@ -9,3 +9,6 @@ List of Linux Commands
 
 ### **Setting hostname**
 * hostnamectl set-hostname "name"
+
+### **Server Request**
+* wget http://172.16.50.3
