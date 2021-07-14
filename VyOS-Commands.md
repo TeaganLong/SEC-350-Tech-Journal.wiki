@@ -71,6 +71,11 @@
 * commit
 * save
 
+### **Enable SSH Login**
+* set service ssh listen-address 10.0.17.17
+* commit
+* save
+
 ### **Shortcuts**
 * clear console (clears the console window)
 * ctrl + c (stops a ping)
