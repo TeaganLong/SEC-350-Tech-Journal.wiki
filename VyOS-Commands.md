@@ -8,6 +8,11 @@
 ### **Checking Interfaces**
 * show interfaces
 
+### **Checking Firewall Settings**
+* show firewall (Firewalls and Rules)
+* show (full configuration for the device)
+* show zone-policy (show zone interface assignments and mapping of firewalls to zones)
+
 ### **Editing Interfaces**
 * delete interfaces ethernet eth0 address dhcp
 * set interfaces ethernet eth0 address 10.0.17.150/24
@@ -42,6 +47,24 @@
 * set service dns forwarding allow-from 172.16.50.0/29
 * commit
 * save
+
+### **Create the Zones**
+* set zone-policy zone WAN interface eth0
+
+### **Create the Firewalls**
+* set firewall name WAN-to-DMZ default-action drop
+* set firewall name WAN-to-DMZ enable-default-log
+
+### **Assigning Firewalls to Zones**
+* set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ
+
+### **Create Firewall Rules**
+* set firewall name DMZ-to-WAN rule X (Create a rule)
+* Example rule set:
+* set firewall name DMZ-to-WAN rule 10 action accept 
+* set firewall name DMZ-to-WAN rule 10 destination address 172.16.200.10
+* set firewall name DMZ-to-WAN rule 10 destination port 514
+* set firewall name DMZ-to-WAN rule 10 protocol udp
 
 ### **Shortcuts**
 * clear console (clears the console window)
