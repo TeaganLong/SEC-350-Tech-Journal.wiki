@@ -66,6 +66,11 @@
 * set firewall name DMZ-to-WAN rule 10 destination port 514
 * set firewall name DMZ-to-WAN rule 10 protocol udp
 
+### **Authpriv Configuration**
+* set system syslog host 172.16.50.5 facility authpriv level info
+* commit
+* save
+
 ### **Shortcuts**
 * clear console (clears the console window)
 * ctrl + c (stops a ping)
